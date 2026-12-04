@@ -58,6 +58,9 @@
     "UKER": {
       "submitterId": "260950567", "gdcId": "GRZM00006", "useCases": ["MTB","RD"]
     },
+    "UKF": {
+      "submitterId": "260612124", "gdcId": "GRZHD0003", "useCases": ["MTB","RD"]
+    },
     "UKFR": {
       "submitterId": "260832299", "gdcId": "GRZTUE002", "useCases": ["MTB","RD"]
     },
