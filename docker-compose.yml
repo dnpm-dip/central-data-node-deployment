@@ -92,7 +92,7 @@ services:
       - CCDN_BACKUP_PRIVATE_KEY_PATH=/evaluation/key/${EVALUATION_KEY_FILENAME:-private.pem}
       - CCDN_EVALUATION_OUTPUT_DIR=/evaluation/output   # "-e CCDN_EVALUATION_OUTPUT_DIR=" for JSON to stdout
       - CCDN_BACKUP_KEY_PASSPHRASE   # passed through from the host if set, else prompted for
-      - CCDN_BFARM_MAPPINGS_CONFIG_FILE   # passed through if set (container path, e.g. under /ccdn_config)
+      - CCDN_BFARM_MAPPINGS_CONFIG_FILE=${CCDN_BFARM_MAPPINGS_CONFIG_FILE:-/ccdn_config/config.json}   # sites for export-datenkranz, the node's own config unless set (container path)
       - JAVA_OPTS                    # passed through if set, e.g. JAVA_OPTS=-Xmx4g
       - TZ=${LOCAL_TIMEZONE:-Europe/Berlin}
     volumes:

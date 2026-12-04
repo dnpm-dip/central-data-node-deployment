@@ -102,6 +102,8 @@ environment. The results are written to `evaluation/output` (`EVALUATION_OUTPUT_
 `<statistic>_<time>.json` plus one CSV per table; with `-e CCDN_EVALUATION_OUTPUT_DIR=` the JSON goes
 to stdout instead. For more heap, e.g. with large submissions, set `JAVA_OPTS=-Xmx4g` in the host
 environment. The container runs as root, so the result files belong to root.
+`export-datenkranz` takes the submitter, GRZ and data node IDs of the sites from the node's own
+`config/config.json`; another file can be given as container path in `CCDN_BFARM_MAPPINGS_CONFIG_FILE`.
 
 The results of `export` and `export-datenkranz` contain clinical data: delete them, like the
 private key, from the server once they're no longer needed.
